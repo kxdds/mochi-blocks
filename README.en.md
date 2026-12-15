@@ -10,12 +10,12 @@ Leave a column open for a four-line clear, or summon a little whale to eat the t
 
 Choose a mode at the top, then press **开始游戏** to start.
 
-- **经典模式 · Classic** uses a 10 × 20 board. Clear full rows, hold a piece for later and plan ahead with three previews. Every ten cleared rows increase the speed until level 20.
+- **经典模式 · Classic** uses a 10 × 20 board. Clear full rows, hold a piece for later and plan ahead with three previews on wide screens or two on narrow screens. Every ten cleared rows increase the speed until level 20.
 - **现代模式 · Modern** adds stars, chain reactions and six spells. Clear a row containing a star to remove every block of that color. After three stars, the next five pieces break into individual blocks that settle into gaps. Once the meter fills, press **F** to choose one of three spells.
 
 Use the arrow keys to move, rotate and soft drop. Press **Z** to turn counterclockwise, **Space** to hard drop, **C** to hold, **P** to pause and **M** to mute. On touchscreens, tap to rotate, drag sideways to move, swipe up to hold and swipe down quickly to hard drop.
 
-Choose any of the six portraits to change the theme mid-game. The browser stores each mode's progress and high score locally. The online and offline versions have separate saves.
+Tap **切换皮肤** to open the theme picker. On wide screens, you can also choose any of the six portraits to switch themes mid-game. The browser stores each mode's progress and high score locally. The online and offline versions have separate saves.
 
 | Strawberry meadow | 3D candy | Pixel night |
 | :---: | :---: | :---: |
