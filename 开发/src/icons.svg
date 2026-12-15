@@ -1,0 +1,41 @@
+<svg width="0" height="0" xmlns="http://www.w3.org/2000/svg" class="svgdefs" aria-hidden="true">
+ <defs>
+  <symbol id="i-pad" viewBox="0 0 32 32">
+   <path d="M12 7c3 1 5 1 8 0 5-1 7 1 9 9 3 12-3 13-8 7l-2-2h-6l-2 2C6 29 0 28 3 16 5 8 7 6 12 7Z" fill="currentColor" stroke="currentColor" stroke-width="1.8"/>
+   <g stroke="var(--knockout,#ff7891)" stroke-width="2.8" stroke-linecap="round"><path d="M7 15h7m-3.5-3.5v7M21 17h.1M24 13h.1"/></g>
+  </symbol>
+  <symbol id="i-wand" viewBox="0 0 32 32"><g stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><path d="M18 14 5 28q-3 1-2-2l13-14" stroke-width="2.5" fill="currentColor"/><path d="m22 3 2.4 5.1L30 9l-4 4 .9 5.8-5-2.7-5.2 2.6 1-5.7-4.1-4 5.6-.8Z" stroke-width="2.4" fill="var(--wand,#ffd568)"/><path d="M5 5v6M2 8h6M24 23v5M21.5 25.5h5" stroke-width="2.5"/></g></symbol>
+  <symbol id="i-sound" viewBox="0 0 32 32"><path fill="currentColor" d="M4 10h5l6-5q3-2 3 2v18q0 4-3 2l-6-5H4q-2 0-2-3v-6q0-3 2-3Z"/><path d="M22 11q4 5 0 10M26 7q8 9 0 18" stroke="currentColor" fill="none" stroke-width="3" stroke-linecap="round"/></symbol>
+  <symbol id="i-mute" viewBox="0 0 32 32"><path fill="currentColor" d="M4 10h5l6-5q3-2 3 2v18q0 4-3 2l-6-5H4q-2 0-2-3v-6q0-3 2-3Z"/><path d="M22 12l7 8m0-8-7 8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+  <symbol id="i-music" viewBox="0 0 32 32"><path d="M11 22V8l16-4v15M12 13l15-4" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><ellipse cx="7.5" cy="23" rx="5.6" ry="4.4" fill="currentColor"/><ellipse cx="23" cy="20" rx="5.6" ry="4.4" fill="currentColor"/></symbol>
+  <symbol id="i-help" viewBox="0 0 32 32"><path d="M9 10C9 2 24 1 24 10c0 6-8 5-8 10" fill="none" stroke="currentColor" stroke-width="4.7" stroke-linecap="round"/><circle cx="16" cy="27" r="2.9" fill="currentColor"/></symbol>
+  <symbol id="i-settings" viewBox="0 0 32 32">
+   <g fill="currentColor">
+    <path fill-rule="evenodd" d="M13 2Q16 1 19 2L20 5L23 6L26 5Q29 7 29 10L27 13L28 16L31 18Q31 22 28 24L24 23L22 25L22 29Q18 31 15 30L13 27L10 26L7 27Q4 26 3 22L5 19L4 16L1 14Q1 10 4 8L8 9L10 7L10 4ZM16 10A6 6 0 1 0 16 22A6 6 0 1 0 16 10"/>
+   </g>
+  </symbol>
+  <symbol id="i-pause" viewBox="0 0 32 32"><g fill="currentColor"><rect x="6" y="5" width="7.4" height="22" rx="3.2"/><rect x="18.6" y="5" width="7.4" height="22" rx="3.2"/></g></symbol>
+  <symbol id="i-play" viewBox="0 0 32 32"><path d="M6 6Q6 1 11 3L28 13Q32 16 28 19L11 29Q6 31 6 26Z" fill="currentColor"/></symbol>
+  <symbol id="i-close" viewBox="0 0 32 32"><path d="m8 8 16 16M24 8 8 24" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 32 32"><path d="m11 7 10 9-10 9" stroke="currentColor" stroke-width="4.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-ok" viewBox="0 0 32 32"><path d="m6 17 7 7L27 8" stroke="currentColor" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 32 32"><path d="M15 3Q16 0 17 3C19 11 21 13 29 15Q32 16 29 17C21 19 19 21 17 29Q16 32 15 29C13 21 11 19 3 17Q0 16 3 15C11 13 13 11 15 3Z" fill="var(--spark,#ffda57)" stroke="var(--sparkline,#bd733e)" stroke-width="2.3" stroke-linejoin="round"/></symbol>
+  <symbol id="i-star" viewBox="0 0 32 32"><path d="M13 5Q16 0 19 5L22 10L28 11Q33 12 29 17L25 21L26 27Q26 31 21 29L16 26L10 29Q5 31 6 26L7 21L3 17Q-1 12 4 11L10 10Z" stroke="#aa5b32" fill="#ffcf42" stroke-linejoin="round" stroke-width="2.1"/><path d="M13 10l2-3M10 14l-4 1" fill="none" stroke="#fff5aa" stroke-linecap="round" stroke-width="2.8"/></symbol>
+  <symbol id="i-crown" viewBox="0 0 32 32"><path d="m4 12 5.7 2L16 6l6.3 8L29 11l-3 15H7Z" fill="#ffd153" stroke="#a35b36" stroke-width="2.3" stroke-linejoin="round"/><path d="M7 21h18" stroke="#ef993d" stroke-width="2.4"/><g stroke="#a35b36" stroke-width="1.8" fill="#ffdb52"><circle cx="4" cy="10" r="2.6"/><circle cx="16" cy="5" r="2.6"/><circle cx="28" cy="10" r="2.6"/></g><path d="M16 13l3 3.3-3 3.3-3-3.3Z" fill="#fa726c"/></symbol>
+  <symbol id="i-level" viewBox="0 0 32 32"><path d="M7 8Q11 3 18 6T29 5V20Q25 23 18 20T7 21Z" fill="#ff8ca5" stroke="#9e514a" stroke-width="2.3" stroke-linejoin="round"/><path d="M6 5v23" stroke="#7e4939" stroke-width="3.6" stroke-linecap="round"/><circle cx="6" cy="5" r="3" stroke="#a45f37" stroke-width="1.6" fill="#ffd764"/><path d="M14 11q1-3 4 0 4-2 4 1-1 2-4 4-5-3-4-5" fill="#fffdf7"/></symbol>
+  <symbol id="i-lines" viewBox="0 0 32 32"><g stroke="#427b6c" stroke-width="2.1" stroke-linejoin="round"><path d="m2 21 14 7 14-7-14-7Z" fill="#65c09f"/><path d="m2 15 14 7 14-7-14-7Z" fill="#8bdcb6"/><path d="m2 9 14 7 14-7-14-6Z" fill="#abeece"/></g><path d="m10 9 6-2" stroke="#fff" stroke-linecap="round" stroke-width="2"/></symbol>
+  <symbol id="i-next" viewBox="0 0 32 32"><g fill="#ff95a3" stroke="#a35342" stroke-width="2.3" stroke-linejoin="round"><path d="M3 8Q3 5 6 7L16 14Q18 16 16 18L6 25Q3 27 3 24Z"/><path d="M16 8Q16 5 19 7L29 14Q31 16 29 18L19 25Q16 27 16 24Z"/></g></symbol>
+  <symbol id="i-shirt" viewBox="0 0 32 32"><path d="M11 4C12 10 20 10 21 4L25 5L31 12L26 17L23 15V28H9V15L6 17L1 12L7 5Z" fill="#ff94af" stroke="#9e5245" stroke-linejoin="round" stroke-width="2.2"/><path d="M12 16Q13 13 16 16Q19 13 20 16Q21 18 16 21Q11 18 12 16" fill="white"/></symbol>
+  <symbol id="i-hold" viewBox="0 0 32 32"><g stroke="#86513c" stroke-width="2.2" stroke-linejoin="round"><path d="M7 22V9Q7 5 10 5H22Q25 5 25 9V22Z" fill="#ffecc7"/><path d="M3 14H29L27 26Q27 28 24 28H8Q5 28 5 26Z" fill="#f6ba74"/><rect x="2" y="13" width="28" height="5" rx="2" fill="#ffd899"/></g><path d="M12 22Q13 19 16 22Q19 19 20 22Q21 24 16 26Q11 24 12 22" fill="#fff8ee"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 32 32"><path d="M16 29C10 25 1 19 1 11C1 3 10 1 16 8C22 1 31 3 31 11C31 19 22 25 16 29Z" fill="currentColor"/></symbol>
+  <symbol id="i-berry" viewBox="0 0 64 64"><path d="M11 16Q31 6 50 18Q65 29 40 56Q32 65 22 56Q-5 27 11 16Z" fill="#ff6b79" stroke="#944b32" stroke-width="3.5"/><path d="M15 21Q22 18 33 19Q49 22 47 32Q42 47 32 53Q16 50 12 32Z" fill="#ff8790"/><g stroke-linecap="round" fill="none"><path d="M20 28l-2 3M35 30l-1 3M43 38l-1 2M27 40l-1 2M32 49l-1 1" stroke="#fff9bd" stroke-width="4"/><path d="M15 24l-2 3" stroke="white" stroke-width="4"/></g><path d="M26 13Q15 9 10 14Q8 22 23 21Q21 32 32 21Q49 31 44 21Q57 21 53 15Q47 11 38 13Q47 0 36 5Q31 9 31 11Q22 -2 18 6Z" fill="#89d88f" stroke="#755039" stroke-width="3.4" stroke-linejoin="round"/></symbol>
+  <symbol id="i-flower" viewBox="0 0 40 40"><path d="M20 10C23 -5 38 5 30 15C45 15 39 33 28 27C33 41 13 43 14 29C3 38 -5 21 9 18C-1 9 15 -1 20 10Z" fill="#fffef9" stroke="#966144" stroke-width="2.4" stroke-linejoin="round"/><circle cx="20" cy="20" r="6" fill="#ffce44" stroke="#e89532" stroke-width="1.8"/></symbol>
+  <symbol id="i-left" viewBox="0 0 32 32"><path d="M27 16H6M15 6 5 16l10 10" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+  <symbol id="i-right" viewBox="0 0 32 32"><path d="M5 16h21M17 6l10 10-10 10" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+  <symbol id="i-up" viewBox="0 0 32 32"><path d="M16 27V6M6 15 16 5l10 10" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+  <symbol id="i-down" viewBox="0 0 32 32"><path d="M16 5v21M6 17l10 10 10-10" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 32 32"><path d="M16 4v16M7 12l9 9 9-9M5 28h22" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+  <symbol id="i-rotate" viewBox="0 0 32 32"><path d="M27 13A11 11 0 1 0 26 22M28 4v10h-9" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+  <symbol id="i-full" viewBox="0 0 32 32"><path d="M5 12V5h7M20 5h7v7M5 20v7h7M20 27h7v-7" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+ </defs>
+</svg>

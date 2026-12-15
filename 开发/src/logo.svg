@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 92" role="img" aria-label="团子方块" class="wordmark" fill="none" stroke-linejoin="round" stroke-linecap="round">
+ <defs>
+  <linearGradient id="berryInk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff97aa"/><stop offset="1" stop-color="#ff617f"/></linearGradient>
+  <linearGradient id="peachInk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffd45f"/><stop offset="1" stop-color="#ff9f40"/></linearGradient>
+  <g id="logot1">
+   <path transform="rotate(-5 21 24)" d="M6 3H35Q41 3 41 10V37Q41 44 34 44H7Q0 44 0 38V10Q0 3 6 3ZM9 17H33M26 11V32Q26 37 20 35M24 18L10 31"/>
+   <path transform="rotate(4 73 24)" d="M56 6H85Q90 6 85 10L74 18V36Q74 46 63 42M52 23H93"/>
+  </g>
+  <g id="logot2">
+   <path transform="rotate(-4 123 24)" d="M119 2L123 7M102 13H145M117 15Q117 34 105 43M117 25H138Q137 48 126 43"/>
+   <path transform="rotate(5 177 24)" d="M159 7V35M152 18H166M152 37L166 31M173 12H192V25M171 25H197M182 2V17Q182 34 170 43M185 27Q189 37 198 42"/>
+  </g>
+  <g id="logot"><use href="#logot1"/><use href="#logot2"/></g>
+  <g id="logoj"><path d="M-8 0v1M8 0v1" stroke-width="3" stroke="#623638"/><path d="M-3 2Q0 6 3 2" stroke="#623638" stroke-width="1.9"/><path d="M-10 4h2M8 4h2" stroke="#f58184" stroke-width="2.4"/></g>
+ </defs>
+ <g transform="translate(84 22)">
+  <use href="#logot" y="2.2" stroke="#854830" stroke-width="17.1"/>
+  <use href="#logot" stroke="#854830" stroke-width="16.3"/>
+  <use href="#logot" y="0.2" stroke="#fffdf1" stroke-width="12.4"/>
+  <g stroke-width="7.5">
+   <use href="#logot1" y="1.65" stroke="#f24560"/><use href="#logot1" stroke="url(#berryInk)"/>
+   <use href="#logot2" y="1.65" stroke="#f4833a"/><use href="#logot2" stroke="url(#peachInk)"/>
+  </g>
+  <path d="M6 3L12 2M57 4H61M102 13H107M174 11H177" stroke="#fff9f0" opacity=".8" stroke-width="2.3"/>
+ </g>
+ <g transform="translate(6 2) rotate(-8 35 44)" stroke="#82442d" stroke-width="2.8">
+  <rect x="3" y="43" width="33" height="32" rx="9" fill="#4fc793"/>
+  <rect x="4.6" y="44" width="30" height="26" rx="8" stroke="none" fill="#8beab6"/>
+  <rect x="36" y="43" width="33" height="32" rx="9" fill="#eca033"/>
+  <rect x="37.6" y="44" width="30" height="26" rx="8" stroke="none" fill="#ffdd58"/>
+  <use href="#logoj" x="19" y="58"/><use href="#logoj" x="52" y="58"/>
+  <g transform="rotate(8 36 30)">
+   <path d="M19 19Q11 -2 21 4Q26 6 27 18M38 17Q38 2 44 3Q52 3 46 20" fill="#ffabc2"/>
+   <rect x="14" y="15" width="37" height="31" rx="10" fill="#ff7492"/>
+   <rect x="15.4" y="16" width="34" height="25" rx="9" stroke="none" fill="#ff9eb7"/>
+   <use href="#logoj" x="33" y="30"/>
+   <path d="M19 23Q20 19 24 19" stroke="white" stroke-width="2.7"/>
+  </g>
+  <path d="M8 52Q10 48 14 48M41 51Q43 48 46 48" stroke="white" stroke-width="2.3"/>
+ </g>
+ <path d="M71 7Q73 15 80 16Q73 17 71 25Q69 17 62 16Q69 15 71 7Z" fill="#ffdc50" stroke="#ac6023" stroke-width="1.6"/>
+ <path d="M290 13Q291 19 297 20Q291 21 290 27Q289 21 283 20Q289 19 290 13Z" fill="#ffe15f" stroke="#ac6023" stroke-width="1.6"/>
+</svg>

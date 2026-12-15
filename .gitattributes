@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.webp binary
+*.woff2 binary
+/团子方块.html linguist-generated=true -diff

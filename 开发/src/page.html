@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#cff0ff">
+<meta name="description" content="团子方块，六个小世界，两种落块玩法。单机离线可玩。">
+<title>团子方块</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='2' y='6' width='36' height='32' rx='10' fill='%23ff91a9' stroke='%23714036' stroke-width='3'/%3E%3Cg fill='%23623931'%3E%3Ccircle cx='12' cy='21' r='3'/%3E%3Ccircle cx='28' cy='21' r='3'/%3E%3C/g%3E%3Cpath d='M16 24q4 5 8 0' stroke='%23623931' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<style>@@STYLE@@</style>
+</head>
+<body data-skin="meadow" data-status="idle" data-mode="classic">
+@@ICONS@@
+<div id="landscape" aria-hidden="true"></div>
+<div id="breeze" aria-hidden="true"></div>
+<div class="app" id="app">
+  <header class="header">
+    <h1>@@LOGO@@</h1>
+    <nav class="mode-switch rim" aria-label="游戏模式">
+      <button type="button" data-mode="classic" aria-pressed="true">[pad]经典模式</button>
+      <button type="button" data-mode="modern" aria-pressed="false">[wand]现代模式</button>
+    </nav>
+    <div class="tools">
+      <button class="circle rim" id="sound" title="静音" aria-label="静音">[sound]</button>
+      <button class="circle rim" id="help" title="玩法说明" aria-label="玩法说明">[help]</button>
+      <button class="circle rim" id="settings" title="游戏设置" aria-label="游戏设置">[settings]</button>
+      <button class="circle rim" id="pause" title="暂停游戏 (P)" aria-label="暂停游戏">[pause]</button>
+    </div>
+  </header>
+  <main class="console">
+    <aside class="left-stack">
+      <section class="score-box panel rim" aria-label="本局数据">
+        <div class="companion"><b>[spark]</b><button type="button" id="friend" aria-label="摸摸莓莓兔"><span class="friend"></span></button><b>[spark]</b></div>
+        <div class="points">
+          <h2>[star]得分</h2>
+          <strong id="score">000000</strong>
+        </div>
+        <dl class="stats">
+          <div class="best"><dt>[crown]最高分</dt><dd id="best">0</dd></div>
+          <div><dt>[level]等级</dt><dd id="level">1</dd></div>
+          <div><dt>[lines]消行</dt><dd id="lines">0</dd></div>
+        </dl>
+      </section>
+      <button class="hold-box panel rim" id="hold" title="暂存方块 (C)" aria-label="暂存方块">
+        <span class="caption">[hold]暂存<kbd>C</kbd></span>
+        <span class="hold-content">
+          <canvas width="480" height="240" id="hold-preview" aria-hidden="true"></canvas>
+          <span class="empty">[heart]</span>
+        </span>
+      </button>
+      <button id="magic" class="magic panel rim" aria-label="星愿魔法">
+        <span class="caption">[wand]<span id="spell-label">星愿魔法</span><kbd>F</kbd></span>
+        <span class="meter"><span></span></span>
+        <span id="power-note"><span id="stars" aria-hidden="true">[star][star][star]</span><b id="party-time"></b><b id="ice-time"></b></span>
+      </button>
+    </aside>
+    <section class="frame" aria-label="游戏区">
+      <div class="plate" id="plate">
+        <div class="field" id="field">
+          <canvas id="board" width="680" height="1360" role="img" aria-label="10 列 20 行落块棋盘">请使用支持 Canvas 的浏览器</canvas>
+          <div id="start-layer">
+            <div class="start-ornament" aria-hidden="true">[spark][spark][spark]</div>
+            <button id="start" class="primary">[play]开始游戏</button>
+            <span id="modern-tease">[star]消除星星，释放魔法</span>
+          </div>
+          <div id="intermission" hidden>
+            <div class="inter-inner">
+              <div class="finish-friend" aria-hidden="true">[spark]<span class="friend"></span>[spark]</div>
+              <h2 id="banner-title">已暂停</h2>
+              <p id="banner-note"></p>
+              <button id="resume" class="primary">[play]继续游戏</button>
+              <div class="actions"><button id="restart">重新开始</button><button id="home">返回首页</button></div>
+            </div>
+          </div>
+
+        </div>
+        <div id="badge-a" class="decal" aria-hidden="true">[berry]</div>
+        <div id="badge-b" class="decal" aria-hidden="true">[star]</div>
+        <div id="badge-c" class="decal" aria-hidden="true">[flower]</div>
+      </div>
+      <canvas id="effects" aria-hidden="true"></canvas>
+      <div id="callout" aria-hidden="true"></div>
+    </section>
+    <aside class="right-stack">
+      <section class="next-box panel rim">
+        <h2>[next]下一个</h2>
+        <div id="queue" aria-label="接下来的方块">
+          <canvas width="480" height="252"></canvas>
+          <canvas width="480" height="252"></canvas>
+          <canvas width="480" height="252"></canvas>
+        </div>
+      </section>
+      <section class="closet panel rim">
+        <button class="caption" id="wardrobe" title="查看全部皮肤" aria-label="切换皮肤">[shirt]切换皮肤[chevron]</button>
+        <div id="swatches"></div>
+      </section>
+    </aside>
+  </main>
+  <footer>
+    <div class="hints" aria-label="快捷键">
+      <span><kbd>[left]</kbd><kbd>[right]</kbd>移动</span>
+      <span><kbd>[up]</kbd>旋转</span>
+      <span><kbd>[down]</kbd>加速</span>
+      <span><kbd class="wide">空格</kbd>直落</span>
+      <span><kbd>C</kbd>暂存</span>
+      <span><kbd>P</kbd>暂停</span>
+    </div>
+    <div class="touchpad" aria-label="操作按键">
+      <button class="rim" data-act="left" aria-label="向左">[left]</button>
+      <button class="rim" data-act="right" aria-label="向右">[right]</button>
+      <button class="rim" data-act="down" aria-label="加速">[down]</button>
+      <button class="rim" data-act="rotate" aria-label="旋转">[rotate]</button>
+      <button class="rim" data-act="hard" aria-label="直落">[drop]</button>
+    </div>
+  </footer>
+</div>
+<dialog id="modal" class="rim">
+  <div class="modal-wrap">
+    <div class="modal-head">
+      <h2 id="modal-title"></h2>
+      <button class="close" aria-label="关闭">[close]</button>
+    </div>
+    <div id="modal-content"></div>
+  </div>
+</dialog>
+<div role="status" id="toast" aria-live="polite"></div>
+<div class="sr" role="status" aria-live="polite" id="announcement"></div>
+<script>
+'use strict';
+@@CODE@@
+</script>
+<!--
+@@MIT@@
+-->
+<!-- GenSen Rounded, https://github.com/ButTaiwan/gensen-font, embedded subset.
+@@LICENSE@@
+-->
+</body>
+</html>

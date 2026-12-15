@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.env
+.env.*
+.playwright-cli/
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+/开发/output/
+/*.mp4
+*.wav
+*.mov
+*.webm
